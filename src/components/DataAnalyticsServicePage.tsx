@@ -18,7 +18,7 @@ import {
   DATA_ANALYTICS_TOOLS,
   getServiceBySlug,
 } from "@/data/services";
-import { DATA_ANALYTICS_DEMO_PROJECTS } from "@/data/projects";
+import { DATA_ANALYTICS_PROJECTS } from "@/data/projects";
 import { useEnquiryModal } from "@/context/EnquiryModalContext";
 import { ProjectItem } from "@/types";
 import { AnalyticsToolIcon } from "@/components/AnalyticsToolIcon";
@@ -196,7 +196,7 @@ export function DataAnalyticsServicePage() {
                   href="#analytics-projects"
                   className="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-5 py-3.5 text-sm font-semibold text-[#0F172A] transition-colors hover:border-[#2563EB] hover:text-[#2563EB]"
                 >
-                  View Demo Dashboards
+                  View Projects
                 </a>
               </div>
             </div>
@@ -366,15 +366,14 @@ export function DataAnalyticsServicePage() {
               <div className="max-w-2xl">
                 <span className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-[#2563EB]">
                   <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
-                  Analytics Portfolio &amp; Demo Showcase
+                  Analytics Portfolio
                 </span>
                 <h2 className="mt-2 text-3xl font-bold tracking-tight text-[#0F172A]">
-                  Data Analytics Projects &amp; Sample Dashboards
+                  Data Analytics Projects
                 </h2>
                 <p className="mt-3 text-base text-slate-600">
                   Explore our end-to-end Power BI &amp; SQL Zepto Sales &amp;
-                  Influencer Impact Analysis alongside clearly labeled sample
-                  demonstration projects.
+                  Influencer Impact Analysis.
                 </p>
               </div>
               <Link
@@ -388,12 +387,12 @@ export function DataAnalyticsServicePage() {
           </MotionReveal>
 
           <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {DATA_ANALYTICS_DEMO_PROJECTS.map((project, idx) => (
+            {DATA_ANALYTICS_PROJECTS.map((project, idx) => (
               <MotionReveal key={project.slug} delay={idx * 0.04}>
                 <ProjectCard
                   project={project}
                   onSelect={setSelectedProject}
-                  ctaLabel={project.isDemo ? "View Demo Details" : "View Details"}
+                  ctaLabel="View Details"
                 />
               </MotionReveal>
             ))}

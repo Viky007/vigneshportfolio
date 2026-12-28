@@ -1,0 +1,174 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="windowShadow" x="120" y="60" width="1360" height="800" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="28" stdDeviation="34" flood-color="#1C1714" flood-opacity="0.16" />
+    </filter>
+    <filter id="cardShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#1C1714" flood-opacity="0.12" />
+    </filter>
+    <radialGradient id="glowWarm" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(360 220) rotate(35) scale(480 340)">
+      <stop stop-color="#D4A373" stop-opacity="0.28" />
+      <stop offset="1" stop-color="#D4A373" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowTerra" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1240 310) rotate(140) scale(440 320)">
+      <stop stop-color="#C86D51" stop-opacity="0.20" />
+      <stop offset="1" stop-color="#C86D51" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="browserBody">
+      <rect x="190" y="96" width="1220" height="708" rx="18" />
+    </clipPath>
+    <linearGradient id="bgStudio" x1="0" y1="0" x2="1600" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EFECE7" />
+      <stop offset="1" stop-color="#E5E1DA" />
+    </linearGradient>
+    <linearGradient id="polaroidBg1" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#F6EADF" />
+      <stop offset="1" stop-color="#EAD2BC" />
+    </linearGradient>
+    <linearGradient id="polaroidBg2" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#F4E5DF" />
+      <stop offset="1" stop-color="#E6C7BC" />
+    </linearGradient>
+    <linearGradient id="polaroidBg3" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#F5EFE6" />
+      <stop offset="1" stop-color="#DDD2C3" />
+    </linearGradient>
+    <linearGradient id="polaroidBg4" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#EAEFE9" />
+      <stop offset="1" stop-color="#D4DDD2" />
+    </linearGradient>
+  </defs>
+
+  <!-- Studio backdrop -->
+  <rect width="1600" height="900" fill="url(#bgStudio)" />
+
+  <!-- Floating browser frame -->
+  <g filter="url(#windowShadow)">
+    <rect x="190" y="96" width="1220" height="708" rx="18" fill="#FAF6F0" />
+  </g>
+
+  <g clip-path="url(#browserBody)">
+    <!-- Ambient storefront glows -->
+    <rect x="190" y="96" width="1220" height="708" fill="#FAF6F0" />
+    <rect x="190" y="142" width="1220" height="662" fill="url(#glowWarm)" />
+    <rect x="190" y="142" width="1220" height="662" fill="url(#glowTerra)" />
+
+    <!-- Browser chrome bar -->
+    <rect x="190" y="96" width="1220" height="46" fill="#F2EDE5" />
+    <line x1="190" y1="142" x2="1410" y2="142" stroke="#1C1714" stroke-opacity="0.08" />
+    <circle cx="222" cy="119" r="6" fill="#D5CEC4" />
+    <circle cx="242" cy="119" r="6" fill="#D5CEC4" />
+    <circle cx="262" cy="119" r="6" fill="#D5CEC4" />
+    <rect x="490" y="106" width="620" height="26" rx="8" fill="#FAF6F0" stroke="#1C1714" stroke-opacity="0.08" />
+    <text x="800" y="123" text-anchor="middle" fill="#6B5E54" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="500">uniquecrafts-one.vercel.app</text>
+
+    <!-- Storefront Navbar -->
+    <rect x="190" y="142" width="1220" height="68" fill="#FAF6F0" fill-opacity="0.88" />
+    <line x1="190" y1="210" x2="1410" y2="210" stroke="#1C1714" stroke-opacity="0.08" />
+
+    <!-- Brand mark + wordmark -->
+    <rect x="252" y="160" width="32" height="32" rx="10" fill="#1C1714" />
+    <path d="M261 176H275M268 169V183" stroke="#FAF6F0" stroke-width="2" stroke-linecap="round" />
+    <rect x="262" y="172" width="12" height="9" rx="1.5" stroke="#D4A373" stroke-width="1.6" />
+    <text x="296" y="182" fill="#1C1714" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" letter-spacing="1.2">UNIQUE CRAFTS</text>
+
+    <!-- Right nav pills -->
+    <rect x="1080" y="159" width="108" height="34" rx="17" fill="#FFFFFF" stroke="#1C1714" stroke-opacity="0.1" />
+    <text x="1134" y="180" text-anchor="middle" fill="#5B4F45" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="600">Saved</text>
+    <circle cx="1166" cy="176" r="6" fill="#C86D51" fill-opacity="0.2" />
+    <circle cx="1166" cy="176" r="3" fill="#C86D51" />
+
+    <rect x="1202" y="158" width="146" height="36" rx="18" fill="#1C1714" />
+    <text x="1264" y="181" text-anchor="middle" fill="#FAF6F0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600">Bag</text>
+    <circle cx="1318" cy="176" r="10" fill="#C86D51" />
+    <text x="1318" y="180" text-anchor="middle" fill="#FFFFFF" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" font-weight="700">2</text>
+
+    <!-- Left Hero Column -->
+    <!-- Eyebrow Pill -->
+    <rect x="252" y="274" width="248" height="34" rx="17" fill="#FFFFFF" stroke="#1C1714" stroke-opacity="0.1" />
+    <circle cx="272" cy="291" r="4.5" fill="#C86D51" />
+    <text x="288" y="295" fill="#5B4F45" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="600">Handcrafted Treasures • Made to Order</text>
+
+    <!-- Headline -->
+    <text x="252" y="378" fill="#1C1714" font-family="Georgia, 'Times New Roman', serif" font-size="60" font-weight="600">Gifting turned into</text>
+    <text x="252" y="446" fill="#C86D51" font-family="Georgia, 'Times New Roman', serif" font-size="60" font-style="italic" font-weight="400">living memories.</text>
+    <rect x="252" y="458" width="415" height="3" rx="1.5" fill="#C86D51" fill-opacity="0.7" />
+
+    <!-- Subcopy -->
+    <text x="252" y="508" fill="#5B4F45" font-family="ui-sans-serif, system-ui, sans-serif" font-size="17">From scannable Spotify Polaroids and die-cast car</text>
+    <text x="252" y="534" fill="#5B4F45" font-family="ui-sans-serif, system-ui, sans-serif" font-size="17">bouquets to luxury hampers—personalized by hand.</text>
+
+    <!-- CTA button -->
+    <rect x="252" y="574" width="224" height="52" rx="26" fill="#1C1714" />
+    <text x="350" y="606" text-anchor="middle" fill="#FAF6F0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600">Explore Collection</text>
+    <path d="M432 600H446M441 595L446 600L441 605" stroke="#FAF6F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Trust bar -->
+    <line x1="252" y1="666" x2="720" y2="666" stroke="#1C1714" stroke-opacity="0.1" />
+    <circle cx="262" cy="698" r="5" fill="#C86D51" />
+    <text x="276" y="702" fill="#5B4F45" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="500">Custom Photo &amp; Notes</text>
+    <circle cx="436" cy="698" r="5" fill="#C86D51" />
+    <text x="450" y="702" fill="#5B4F45" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="500">Luxury Ribbon Wrap</text>
+    <circle cx="596" cy="698" r="5" fill="#C86D51" />
+    <text x="610" y="702" fill="#5B4F45" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="500">WhatsApp Orders</text>
+
+    <!-- Right Column: 2x2 Tilted Polaroid Product Cards -->
+    <!-- Card 1 (top-left) -->
+    <g transform="translate(888 268) rotate(-5)" filter="url(#cardShadow)">
+      <rect x="0" y="0" width="204" height="232" rx="16" fill="#FFFFFF" stroke="#1C1714" stroke-opacity="0.06" />
+      <rect x="12" y="12" width="180" height="170" rx="10" fill="url(#polaroidBg1)" />
+      <!-- Minimal bouquet art -->
+      <path d="M102 152L76 96H128L102 152Z" fill="#D4A373" fill-opacity="0.7" />
+      <circle cx="84" cy="84" r="18" fill="#C86D51" fill-opacity="0.85" />
+      <circle cx="118" cy="82" r="16" fill="#B55D44" fill-opacity="0.8" />
+      <circle cx="102" cy="68" r="20" fill="#E39A82" />
+      <path d="M90 120H114" stroke="#FAF6F0" stroke-width="3" stroke-linecap="round" />
+      <text x="16" y="206" fill="#1C1714" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">Jhumka Bouquet</text>
+      <text x="188" y="206" text-anchor="end" fill="#C86D51" font-family="ui-monospace, monospace" font-size="11" font-weight="600">₹1,299</text>
+    </g>
+
+    <!-- Card 2 (top-right) -->
+    <g transform="translate(1124 294) rotate(5)" filter="url(#cardShadow)">
+      <rect x="0" y="0" width="204" height="232" rx="16" fill="#FFFFFF" stroke="#1C1714" stroke-opacity="0.06" />
+      <rect x="12" y="12" width="180" height="170" rx="10" fill="url(#polaroidBg2)" />
+      <!-- Minimal polaroid stack art -->
+      <rect x="52" y="34" width="98" height="122" rx="6" transform="rotate(-6 101 95)" fill="#FFFFFF" />
+      <rect x="60" y="42" width="82" height="78" rx="4" transform="rotate(-6 101 95)" fill="#D4A373" fill-opacity="0.45" />
+      <rect x="74" y="128" width="54" height="6" rx="3" transform="rotate(-6 101 95)" fill="#1C1714" fill-opacity="0.55" />
+      <circle cx="101" cy="78" r="14" fill="#C86D51" fill-opacity="0.7" />
+      <text x="16" y="206" fill="#1C1714" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">Spotify Polaroids</text>
+      <text x="188" y="206" text-anchor="end" fill="#C86D51" font-family="ui-monospace, monospace" font-size="11" font-weight="600">₹149</text>
+    </g>
+
+    <!-- Card 3 (bottom-left) -->
+    <g transform="translate(882 522) rotate(3)" filter="url(#cardShadow)">
+      <rect x="0" y="0" width="204" height="232" rx="16" fill="#FFFFFF" stroke="#1C1714" stroke-opacity="0.06" />
+      <rect x="12" y="12" width="180" height="170" rx="10" fill="url(#polaroidBg3)" />
+      <!-- Minimal gift trunk art -->
+      <rect x="44" y="64" width="116" height="80" rx="8" fill="#1C1714" />
+      <rect x="44" y="54" width="116" height="20" rx="6" fill="#322823" />
+      <rect x="94" y="54" width="16" height="90" fill="#D4A373" />
+      <rect x="44" y="96" width="116" height="12" fill="#D4A373" fill-opacity="0.9" />
+      <circle cx="94" cy="48" r="9" fill="#C86D51" />
+      <circle cx="110" cy="48" r="9" fill="#C86D51" />
+      <text x="16" y="206" fill="#1C1714" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">Royal Gift Trunk</text>
+      <text x="188" y="206" text-anchor="end" fill="#C86D51" font-family="ui-monospace, monospace" font-size="11" font-weight="600">₹3,999</text>
+    </g>
+
+    <!-- Card 4 (bottom-right) -->
+    <g transform="translate(1118 542) rotate(-4)" filter="url(#cardShadow)">
+      <rect x="0" y="0" width="204" height="232" rx="16" fill="#FFFFFF" stroke="#1C1714" stroke-opacity="0.06" />
+      <rect x="12" y="12" width="180" height="170" rx="10" fill="url(#polaroidBg4)" />
+      <!-- Minimal hamper art -->
+      <rect x="46" y="72" width="112" height="72" rx="8" fill="#3A5A40" fill-opacity="0.9" />
+      <rect x="58" y="48" width="38" height="32" rx="6" fill="#D4A373" />
+      <rect x="104" y="42" width="42" height="38" rx="6" fill="#C86D51" />
+      <rect x="46" y="98" width="112" height="10" fill="#FAF6F0" fill-opacity="0.5" />
+      <text x="16" y="206" fill="#1C1714" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">Custom Hamper</text>
+      <text x="188" y="206" text-anchor="end" fill="#C86D51" font-family="ui-monospace, monospace" font-size="11" font-weight="600">₹1,499</text>
+    </g>
+  </g>
+
+  <!-- Crisp browser border -->
+  <rect x="190" y="96" width="1220" height="708" rx="18" stroke="#1C1714" stroke-opacity="0.08" stroke-width="1.5" />
+</svg>

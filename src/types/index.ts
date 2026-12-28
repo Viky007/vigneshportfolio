@@ -37,7 +37,6 @@ export interface ProjectItem {
   imageAlt: string;
   liveUrl?: string;
   repoUrl?: string;
-  isDemo?: boolean;
   highlights: string[];
   architectureSummary: string;
   featured: boolean;

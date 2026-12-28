@@ -92,7 +92,7 @@ export function ServicesClient() {
                       className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 px-4 py-3 text-sm font-semibold text-[#0F172A] transition-colors hover:border-[#2563EB] hover:text-[#2563EB]"
                     >
                       {service.slug === "data-analytics"
-                        ? "Explore Analytics & Demo Projects"
+                        ? "Explore Analytics Projects"
                         : "Dedicated Page"}
                     </Link>
                   </div>

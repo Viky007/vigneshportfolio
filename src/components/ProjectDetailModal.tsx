@@ -2,7 +2,7 @@
 
 import React, { useEffect } from "react";
 import Image from "next/image";
-import { ArrowUpRight, CheckCircle2, Info, Layers, X } from "lucide-react";
+import { ArrowUpRight, CheckCircle2, Layers, X } from "lucide-react";
 import { ProjectItem } from "@/types";
 import { useEnquiryModal } from "@/context/EnquiryModalContext";
 
@@ -72,11 +72,6 @@ export function ProjectDetailModal({
             <span className="rounded-full bg-[#0F172A]/90 px-3 py-1 text-xs font-semibold text-white">
               {project.category}
             </span>
-            {project.isDemo && (
-              <span className="rounded-full bg-[#2563EB] px-3 py-1 text-xs font-semibold text-white">
-                Demo Project
-              </span>
-            )}
           </div>
         </div>
 
@@ -92,20 +87,6 @@ export function ProjectDetailModal({
               {project.fullDescription}
             </p>
           </div>
-
-          {project.isDemo && (
-            <div className="flex items-start gap-2.5 rounded-xl border border-blue-200 bg-[#DBEAFE]/50 p-3.5 text-xs text-[#1E293B]">
-              <Info
-                className="mt-0.5 h-4 w-4 shrink-0 text-[#2563EB]"
-                aria-hidden="true"
-              />
-              <span>
-                <strong>Demonstration Showcase:</strong> Built using sample
-                datasets and sample visualizations to illustrate dashboard
-                layout, cleaning logic, and reporting capabilities.
-              </span>
-            </div>
-          )}
 
           <div>
             <h3 className="text-xs font-semibold uppercase tracking-wider text-slate-500">
@@ -176,9 +157,7 @@ export function ProjectDetailModal({
               </a>
             ) : (
               <span className="text-xs font-medium text-slate-500">
-                {project.isDemo
-                  ? "Sample demonstration dashboard & workflow"
-                  : "Custom deployment / private system architecture"}
+                Custom deployment / private system architecture
               </span>
             )}
 

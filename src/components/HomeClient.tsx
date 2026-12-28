@@ -5,6 +5,7 @@ import Link from "next/link";
 import {
   ArrowRight,
   BadgeIndianRupee,
+  ChevronRight,
   Cpu,
   MessageSquare,
   ShieldCheck,
@@ -12,7 +13,7 @@ import {
   Sparkles,
 } from "lucide-react";
 import { SERVICES } from "@/data/services";
-import { FEATURED_PROJECTS } from "@/data/projects";
+import { FEATURED_PROJECTS, PROJECTS } from "@/data/projects";
 import {
   TARGET_AUDIENCES,
   WHY_CHOOSE_US,
@@ -34,6 +35,12 @@ const WHY_ICON_MAP = {
   ShieldCheck,
 } as const;
 
+const SERVICE_CTA_LABELS: Partial<Record<string, string>> = {
+  "website-development": "View web services",
+  "python-development": "Explore Python services",
+  "data-analytics": "Explore analytics services",
+};
+
 export function HomeClient() {
   const [selectedProject, setSelectedProject] = useState<ProjectItem | null>(
     null
@@ -52,11 +59,11 @@ export function HomeClient() {
               </div>
 
               <h1 className="text-4xl font-extrabold tracking-tight text-[#0F172A] sm:text-5xl lg:text-[3.25rem] lg:leading-[1.12]">
-                Building Digital Solutions That Work.
+                Websites and AI Automation Built to Scale Your Business
               </h1>
 
               <p className="max-w-xl text-base leading-relaxed text-slate-600 sm:text-lg">
-                We help businesses grow through modern websites, intelligent AI
+                I help businesses grow through modern websites, intelligent AI
                 solutions, and powerful business automation.
               </p>
 
@@ -65,7 +72,7 @@ export function HomeClient() {
                   href="/services"
                   className="inline-flex items-center gap-2 rounded-xl bg-[#2563EB] px-6 py-3.5 text-sm font-semibold text-white shadow-sm transition-all hover:bg-[#1D4ED8]"
                 >
-                  Explore Our Services
+                  Explore Services
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </Link>
                 <Link
@@ -73,12 +80,6 @@ export function HomeClient() {
                   className="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-5 py-3.5 text-sm font-semibold text-[#0F172A] transition-colors hover:border-[#2563EB] hover:text-[#2563EB]"
                 >
                   View Our Projects
-                </Link>
-                <Link
-                  href="/contact"
-                  className="inline-flex items-center gap-2 rounded-xl px-4 py-3.5 text-sm font-semibold text-[#2563EB] transition-colors hover:bg-[#DBEAFE]/60"
-                >
-                  Let&apos;s Talk
                 </Link>
               </div>
             </div>
@@ -93,16 +94,19 @@ export function HomeClient() {
             <p className="text-xs font-semibold uppercase tracking-wider text-slate-500">
               Built for Modern Teams &amp; Organizations
             </p>
-            <div className="mt-4 flex flex-wrap gap-2.5">
-              {TARGET_AUDIENCES.map((audience) => (
-                <span
-                  key={audience}
-                  className="rounded-full border border-slate-200 bg-white px-3.5 py-1.5 text-xs font-medium text-[#1E293B]"
-                >
-                  {audience}
-                </span>
+            <ul className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-2 text-sm font-medium text-[#1E293B]">
+              {TARGET_AUDIENCES.map((audience, idx) => (
+                <li key={audience} className="inline-flex items-center gap-3">
+                  {idx > 0 && (
+                    <span
+                      aria-hidden="true"
+                      className="h-1 w-1 rounded-full bg-slate-300"
+                    />
+                  )}
+                  <span>{audience}</span>
+                </li>
               ))}
-            </div>
+            </ul>
           </div>
         </div>
       </section>
@@ -156,7 +160,7 @@ export function HomeClient() {
                             />
                           </div>
                           {isDataAnalytics && (
-                            <span className="rounded-full bg-[#DBEAFE] px-3 py-1 text-xs font-semibold text-[#2563EB]">
+                            <span className="rounded-full bg-[#DBEAFE] px-3 py-1 text-xs font-semibold text-[#1D4ED8]">
                               BI &amp; Reporting
                             </span>
                           )}
@@ -212,7 +216,7 @@ export function HomeClient() {
                         href={`/services/${service.slug}`}
                         className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#2563EB] transition-colors hover:text-[#1D4ED8]"
                       >
-                        Learn More
+                        {SERVICE_CTA_LABELS[service.slug] ?? "Learn More"}
                         <ArrowRight
                           className="h-4 w-4 transition-transform group-hover:translate-x-0.5"
                           aria-hidden="true"
@@ -250,7 +254,7 @@ export function HomeClient() {
             </div>
           </MotionReveal>
 
-          <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-5">
+          <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {WHY_CHOOSE_US.map((item, idx) => {
               const Icon = WHY_ICON_MAP[item.iconName];
               return (
@@ -294,7 +298,7 @@ export function HomeClient() {
                 href="/projects"
                 className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#2563EB] hover:text-[#1D4ED8]"
               >
-                Explore All 6 Projects
+                Explore All {PROJECTS.length} Projects
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </Link>
             </div>
@@ -332,22 +336,36 @@ export function HomeClient() {
             </div>
           </MotionReveal>
 
-          <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-5">
-            {WORK_PROCESS_STEPS.map((item, idx) => (
-              <MotionReveal key={item.step} delay={idx * 0.05}>
-                <div className="relative flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-6">
-                  <span className="font-mono text-xs font-bold tracking-wider text-[#2563EB]">
-                    STEP {item.step}
-                  </span>
-                  <h3 className="mt-3 text-base font-bold text-[#0F172A]">
-                    {item.title}
-                  </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-slate-600">
-                    {item.description}
-                  </p>
-                </div>
-              </MotionReveal>
-            ))}
+          <div className="relative mt-12">
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute left-8 right-8 top-9 z-0 hidden h-px bg-blue-200 lg:block"
+            />
+            <div className="relative z-10 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-5">
+              {WORK_PROCESS_STEPS.map((item, idx) => (
+                <MotionReveal key={item.step} delay={idx * 0.05}>
+                  <div className="relative flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-6">
+                    <span className="inline-flex w-fit items-center rounded-full bg-[#DBEAFE] px-2.5 py-1 font-mono text-xs font-bold tracking-wider text-[#1D4ED8]">
+                      STEP {item.step}
+                    </span>
+                    <h3 className="mt-4 text-base font-bold text-[#0F172A]">
+                      {item.title}
+                    </h3>
+                    <p className="mt-2 text-sm leading-relaxed text-slate-600">
+                      {item.description}
+                    </p>
+                    {idx < WORK_PROCESS_STEPS.length - 1 && (
+                      <span
+                        aria-hidden="true"
+                        className="pointer-events-none absolute -right-[22px] top-9 z-10 hidden h-5 w-5 -translate-y-1/2 items-center justify-center rounded-full border border-blue-200 bg-white text-[#2563EB] lg:flex"
+                      >
+                        <ChevronRight className="h-3.5 w-3.5" />
+                      </span>
+                    )}
+                  </div>
+                </MotionReveal>
+              ))}
+            </div>
           </div>
         </div>
       </section>

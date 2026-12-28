@@ -12,13 +12,13 @@ export const PROJECT_CATEGORIES: readonly ("All" | ProjectCategory)[] = [
 export const PROJECTS: ProjectItem[] = [
   {
     slug: "janma-kidswear-website",
-    title: "JanmaKidswear Website",
+    title: "Janma Kidswear Website",
     category: "Web Development",
     shortDescription:
       "Website development for a sustainable kidswear brand focused on clean storytelling, product discovery, and mobile responsiveness.",
     fullDescription:
       "Designed and developed a modern, brand-aligned web presence for Janma Kidswear—highlighting sustainable fabrics, thoughtful childhood-first design, and effortless browsing across mobile and desktop devices.",
-    technologies: ["React", "Next.js", "Tailwind CSS", "Responsive UI", "SEO"],
+    technologies: ["React", "Next.js", "Tailwind CSS", "Responsive Design", "SEO"],
     image: "/images/projects/janma-kidswear.jpg",
     imageAlt: "JanmaKidswear Website clean showcase preview",
     liveUrl: "https://janma-kidswear-website.vercel.app/",
@@ -33,7 +33,7 @@ export const PROJECTS: ProjectItem[] = [
   },
   {
     slug: "sri-ganesh-acupuncture-clinic",
-    title: "Sri Ganesh Acupuncture Clinic Website",
+    title: "Sri Ganesh Acupuncture Clinic",
     category: "Web Development",
     shortDescription:
       "A professional clinic website with treatment information, service sections, and accessible contact details for patients.",
@@ -51,6 +51,28 @@ export const PROJECTS: ProjectItem[] = [
     architectureSummary:
       "Component-driven static-friendly web architecture optimized for healthcare discoverability, accessibility, and quick patient contact.",
     featured: true,
+  },
+  {
+    slug: "unique-crafts",
+    title: "Unique Crafts",
+    category: "Web Development",
+    shortDescription:
+      "Full-stack bespoke gifting e-commerce storefront featuring custom Polaroids, bouquets, luxury hampers, wishlist, bag, and WhatsApp ordering.",
+    fullDescription:
+      "Designed and built an editorial gifting e-commerce platform for UNIQUE CRAFTS showcasing custom Spotify Polaroids, die-cast car and jhumka bouquets, and 14-compartment luxury hampers—complete with category filtering, search, persistent cart and wishlist, customer reviews, WhatsApp ordering, and a protected admin dashboard.",
+    technologies: ["React", "Tailwind CSS", "Framer Motion", "REST APIs", "E-Commerce"],
+    image: "/images/projects/unique-crafts.svg",
+    imageAlt: "Unique Crafts bespoke gifting storefront mockup preview",
+    liveUrl: "https://uniquecrafts-one.vercel.app/",
+    highlights: [
+      "Editorial storefront with warm cream, terracotta, and serif typography crafted for luxury gifting",
+      "Interactive catalog with category filters, search, sorting, wishlist, and persistent shopping bag",
+      "Product detail modals supporting reviews, personalization notes, and direct WhatsApp ordering",
+      "Protected admin portal (/admin) managing products, orders, jobs, and live backend telemetry",
+    ],
+    architectureSummary:
+      "React SPA styled with Tailwind CSS and Framer Motion, deployed on Vercel and connected to a REST API backend for products, reviews, showcase slots, orders, and authenticated admin operations.",
+    featured: false,
   },
   {
     slug: "real-time-sign-language-translator",
@@ -175,128 +197,9 @@ export const PROJECTS: ProjectItem[] = [
       "Transactional CSV dataset validated in MySQL, modeled in Power BI with structured DAX measures, and surfaced across two interactive executive dashboards.",
     featured: false,
   },
-
-  // Data Analytics & BI Demonstration Projects
-  {
-    slug: "sales-performance-analysis-demo",
-    title: "Sales Performance Analysis",
-    category: "Data Analytics",
-    isDemo: true,
-    shortDescription:
-      "Demo project showcasing regional revenue breakdown, category trends, seasonal growth tracking, and executive KPI visuals.",
-    fullDescription:
-      "Demonstration analytics workflow built on sample retail sales data to illustrate how fragmented order spreadsheets are cleaned in Pandas, queried via SQL, and visualized into clear regional and product-line KPIs.",
-    technologies: ["Python", "Pandas", "Matplotlib", "Seaborn", "Power BI"],
-    image: "/images/projects/demo-sales-performance.jpg",
-    imageAlt: "Sample Sales Performance Analysis dashboard visualization",
-    highlights: [
-      "Demonstration workflow built on synthetic sample retail transaction data",
-      "Multi-region revenue comparison, top-performing SKU rankings, and monthly trend lines",
-      "Interactive filter patterns illustrating margin vs. volume performance analysis",
-    ],
-    architectureSummary:
-      "Sample Jupyter Notebook cleaning pipeline feeding structured summary tables into a clean Power BI and Matplotlib visual layer.",
-    featured: false,
-  },
-  {
-    slug: "business-data-dashboard-demo",
-    title: "Business Data Dashboard",
-    category: "Data Analytics",
-    isDemo: true,
-    shortDescription:
-      "Demo BI dashboard unifying finance, operations, and funnel metrics into interactive Power BI and executive KPI views.",
-    fullDescription:
-      "Sample Business Intelligence dashboard template demonstrating how leadership teams can monitor operational throughput, cash-flow summaries, and target attainment in one interactive Power BI workspace.",
-    technologies: ["Power BI", "SQL", "MySQL", "Microsoft Excel", "DAX"],
-    image: "/images/projects/demo-business-dashboard.jpg",
-    imageAlt: "Sample Business Data Dashboard interface visualization",
-    highlights: [
-      "Demonstration template showcasing interactive cross-filtering across departments",
-      "Sample SQL data model structured for fast star-schema KPI aggregations",
-      "Clean executive layout highlighting revenue, expenses, and operational health",
-    ],
-    architectureSummary:
-      "Relational MySQL demo schema connected to a Power BI semantic layer with custom DAX KPI measures.",
-    featured: false,
-  },
-  {
-    slug: "customer-data-analysis-demo",
-    title: "Customer Data Analysis",
-    category: "Data Analytics",
-    isDemo: true,
-    shortDescription:
-      "Demo customer analytics project covering RFM segmentation, retention cohorts, and purchase frequency distributions.",
-    fullDescription:
-      "Demonstration analytics study using sample customer order histories to illustrate segmentation, repeat-purchase behavior, and retention cohort heatmaps built with Python, Pandas, and Seaborn.",
-    technologies: [
-      "Python",
-      "Pandas",
-      "NumPy",
-      "Seaborn",
-      "Jupyter Notebook",
-    ],
-    image: "/images/projects/demo-customer-analysis.svg",
-    imageAlt: "Sample Customer Data Analysis cohort and segmentation visualization",
-    highlights: [
-      "Sample dataset demonstrating RFM (Recency, Frequency, Monetary) customer grouping",
-      "Cohort retention matrix and customer lifetime distribution plots via Seaborn",
-      "Clear segmentation takeaways formatted for marketing and retention planning",
-    ],
-    architectureSummary:
-      "Reproducible Jupyter Notebook pipeline using Pandas groupby aggregations, NumPy scoring, and Seaborn statistical heatmaps.",
-    featured: false,
-  },
-  {
-    slug: "excel-automation-reporting-demo",
-    title: "Excel Automation & Reporting",
-    category: "Data Analytics",
-    isDemo: true,
-    shortDescription:
-      "Demo automated Excel reporting workflow converting raw multi-sheet CSV exports into formatted executive summaries.",
-    fullDescription:
-      "Sample reporting automation blueprint demonstrating how Python and structured Microsoft Excel templates eliminate manual copy-pasting by validating raw CSV inputs and generating clean summary tables and charts.",
-    technologies: ["Microsoft Excel", "Python", "Pandas", "SQL", "Automation"],
-    image: "/images/projects/demo-excel-automation.svg",
-    imageAlt: "Sample Excel Automation and Reporting workflow visualization",
-    highlights: [
-      "Demonstration pipeline illustrating automated CSV ingestion and schema validation",
-      "Pre-formatted Excel summary tabs with pivot-ready tables and embedded KPI charts",
-      "Designed to reduce repetitive weekly reporting time for operations teams",
-    ],
-    architectureSummary:
-      "Python data-cleaning script paired with standardized Microsoft Excel summary templates for repeatable one-click refreshes.",
-    featured: false,
-  },
-  {
-    slug: "exploratory-data-analysis-demo",
-    title: "Exploratory Data Analysis",
-    category: "Data Analytics",
-    isDemo: true,
-    shortDescription:
-      "Demo EDA notebook profiling missing values, outlier detection, correlation heatmaps, and distribution insights.",
-    fullDescription:
-      "Sample Exploratory Data Analysis (EDA) workflow inside Jupyter Notebook demonstrating structured data auditing, outlier diagnostics, correlation discovery, and visual storytelling prior to BI or ML modeling.",
-    technologies: [
-      "Jupyter Notebook",
-      "Python",
-      "Pandas",
-      "NumPy",
-      "Matplotlib",
-    ],
-    image: "/images/projects/demo-exploratory-analysis.svg",
-    imageAlt: "Sample Exploratory Data Analysis charts and correlation visualization",
-    highlights: [
-      "Demonstration EDA workflow covering null-value profiling and outlier checks",
-      "Correlation heatmaps, boxplots, and distribution histograms in Matplotlib & Seaborn",
-      "Clean, documented notebook structure ready for stakeholder review",
-    ],
-    architectureSummary:
-      "Structured Jupyter Notebook pipeline combining statistical profiling in Pandas/NumPy with clear diagnostic visualizations.",
-    featured: false,
-  },
 ];
 
 export const FEATURED_PROJECTS = PROJECTS.filter((p) => p.featured);
-export const DATA_ANALYTICS_DEMO_PROJECTS = PROJECTS.filter(
+export const DATA_ANALYTICS_PROJECTS = PROJECTS.filter(
   (p) => p.category === "Data Analytics"
 );

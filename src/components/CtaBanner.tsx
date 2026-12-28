@@ -50,9 +50,9 @@ export function CtaBanner({
               </button>
               <Link
                 href="/contact"
-                className="inline-flex w-full items-center justify-center rounded-xl border border-slate-700 bg-slate-800/60 px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:border-slate-500 hover:bg-slate-800 sm:w-auto"
+                className="inline-flex w-full items-center justify-center rounded-xl border border-white/40 bg-white/5 px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:border-white/70 hover:bg-white/15 sm:w-auto"
               >
-                Contact Details
+                Get in Touch
               </Link>
             </div>
           </div>

@@ -99,7 +99,7 @@ export function Navbar() {
                 href={link.href}
                 className={`rounded-lg px-3.5 py-2 text-sm font-medium transition-colors ${
                   active
-                    ? "bg-[#DBEAFE]/70 text-[#2563EB]"
+                    ? "bg-[#DBEAFE]/70 text-[#1D4ED8]"
                     : "text-[#1E293B] hover:bg-slate-100 hover:text-[#0F172A]"
                 }`}
                 aria-current={active ? "page" : undefined}
@@ -156,7 +156,7 @@ export function Navbar() {
                   href={link.href}
                   className={`rounded-lg px-3.5 py-2.5 text-sm font-medium transition-colors ${
                     active
-                      ? "bg-[#DBEAFE] text-[#2563EB]"
+                      ? "bg-[#DBEAFE] text-[#1D4ED8]"
                       : "text-[#1E293B] hover:bg-slate-50"
                   }`}
                   aria-current={active ? "page" : undefined}

@@ -2,7 +2,7 @@ export const SITE_CONFIG = {
   brandName: "Vignesh P",
   fullBrandTitle: "Vignesh P – Technology & Automation Solutions",
   tagline: "Building Digital Solutions That Work.",
-  positioning: "Freelance Developer & AI Automation Specialist",
+  positioning: "Independent Developer & AI Automation Specialist",
   description:
     "Vignesh P is a technology and automation-focused freelance agency helping small businesses, startups, clinics, and educational institutions grow with modern websites, AI solutions, and n8n workflow automation.",
   siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://vigneshp.dev",
@@ -43,7 +43,7 @@ export const WHY_CHOOSE_US = [
   {
     title: "Customized Solutions",
     description:
-      "Every website, AI model, and automation flow is tailored around your exact business operations—never one-size-fits-all templates.",
+      "Every website, AI model, and automation flow is tailored around your exact business operations, not one-size-fits-all templates.",
     iconName: "SlidersHorizontal" as const,
   },
   {
@@ -75,13 +75,13 @@ export const WHY_CHOOSE_US = [
 export const WORK_PROCESS_STEPS = [
   {
     step: "01",
-    title: "Understand Your Requirements",
+    title: "Discovery & Requirements",
     description:
       "We map your current workflow, business goals, pain points, and target users to define clear project outcomes.",
   },
   {
     step: "02",
-    title: "Plan the Solution",
+    title: "Solution Architecture & Planning",
     description:
       "We design the architecture, select the right technology stack, and share a clear scope, timeline, and estimate.",
   },

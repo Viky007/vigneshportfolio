@@ -29,11 +29,6 @@ export function ProjectCard({
           <span className="rounded-full border border-white/60 bg-white/95 px-3 py-1 text-xs font-semibold text-[#0F172A] shadow-xs backdrop-blur-xs">
             {project.category}
           </span>
-          {project.isDemo && (
-            <span className="rounded-full bg-[#2563EB]/95 px-2.5 py-1 text-[11px] font-semibold text-white shadow-xs">
-              Demo Project
-            </span>
-          )}
         </div>
       </div>
 
@@ -88,6 +83,15 @@ export function ProjectCard({
               GitHub Repo
               <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
             </a>
+          )}
+
+          {!project.liveUrl && !project.repoUrl && (
+            <span
+              aria-disabled="true"
+              className="inline-flex items-center gap-1 text-xs font-medium text-slate-500"
+            >
+              Live Site Unavailable
+            </span>
           )}
         </div>
       </div>

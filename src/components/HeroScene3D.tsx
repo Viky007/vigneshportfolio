@@ -219,6 +219,7 @@ export default function HeroScene3D() {
       dpr={[1, 1.75]}
       camera={{ position: [0, 0, 5.4], fov: 44 }}
       gl={{ antialias: true, alpha: true, powerPreference: "high-performance" }}
+      role="img"
       aria-label="Interactive 3D digital technology sphere visualization"
     >
       <ambientLight intensity={1.1} />
